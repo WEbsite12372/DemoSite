@@ -3,99 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Название бизнеса | Услуги</title>
+    <title>Web-разработка: сайты для вашего бизнеса</title>
     <style>
-        /* Стили — сердце твоего сайта */
+        /* Общие стили */
         :root {
-            --primary: #5c67f2; /* Главный цвет (поменяй на свой) */
-            --dark: #1a1a1a;
-            --light: #f9f9f9;
+            --accent: #6366f1;
+            --bg: #f8fafc;
+            --text: #1e293b;
         }
 
         body {
-            font-family: 'Segoe UI', sans-serif;
-            margin: 0;
-            background-color: var(--light);
-            color: var(--dark);
+            font-family: 'Inter', system-ui, sans-serif;
             line-height: 1.6;
+            margin: 0;
+            background-color: var(--bg);
+            color: var(--text);
         }
+
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
 
         /* Шапка */
-        header {
-            padding: 60px 20px;
-            text-align: center;
-            background: #fff;
-        }
+        header { text-align: center; padding: 60px 20px; }
+        header h1 { font-size: 2.5rem; margin-bottom: 10px; color: #000; }
 
-        /* Секции */
-        section { padding: 40px 20px; max-width: 800px; margin: auto; }
-        h2 { text-align: center; margin-bottom: 30px; }
-
-        /* Сетка услуг */
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-        }
-
+        /* Карточки */
         .card {
             background: white;
-            padding: 20px;
-            border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
         }
 
-        /* Кнопка действия */
+        /* Список шагов */
+        .process-list { list-style: none; padding: 0; }
+        .process-list li { margin-bottom: 15px; padding-left: 25px; position: relative; }
+        .process-list li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: bold; }
+
+        /* Кнопка */
         .btn {
             display: block;
-            width: 200px;
-            margin: 30px auto;
-            padding: 15px;
-            background: var(--primary);
-            color: white;
             text-align: center;
+            background: var(--accent);
+            color: white;
+            padding: 18px;
+            border-radius: 12px;
             text-decoration: none;
-            border-radius: 50px;
             font-weight: bold;
-            transition: transform 0.2s;
+            font-size: 1.1rem;
+            transition: 0.3s;
         }
+        .btn:hover { background: #4f46e5; transform: translateY(-2px); }
 
-        .btn:hover { transform: scale(1.05); }
+        /* Футер */
+        footer { text-align: center; padding: 40px; font-size: 0.9rem; color: #64748b; }
 
-        footer { text-align: center; padding: 20px; font-size: 0.8em; opacity: 0.6; }
+        /* Мобильная адаптация */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+        }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>Имя Мастера / Название компании</h1>
-        <p>Качественные услуги для вашего комфорта</p>
+        <h1>Разработка сайтов-визиток</h1>
+        <p>Стильная упаковка для вашего бизнеса за 3-5 дней</p>
     </header>
 
-    <section id="services">
-        <h2>Мои услуги</h2>
-        <div class="services-grid">
-            <div class="card">
-                <h3>Услуга 1</h3>
-                <p>Описание услуги, почему это круто и какая польза клиенту.</p>
-                <strong>Цена: 1000 ₽</strong>
-            </div>
-            <div class="card">
-                <h3>Услуга 2</h3>
-                <p>Краткое описание второй услуги с ключевым преимуществом.</p>
-                <strong>Цена: 2000 ₽</strong>
-            </div>
-        </div>
-    </section>
+    <main class="container">
+        <section class="card">
+            <h2>Почему это выгодно?</h2>
+            <p>Я создаю сайты, которые помогают бизнесу выглядеть профессионально. Никакой сложной разработки, только то, что нужно клиенту: информация, прайс, контакты и кнопка связи.</p>
+        </section>
 
-    <section id="contact">
-        <h2>Связаться со мной</h2>
-        <p style="text-align: center;">Готов ответить на вопросы и договориться о встрече!</p>
-        <a href="https://t.me/твой_ник" class="btn">Написать в Telegram</a>
-    </section>
+        <section class="card">
+            <h2>Стоимость разработки</h2>
+            <p>Фиксированная цена — <strong>от 3 000 до 5 000 ₽</strong>.</p>
+            <p>В эту стоимость входит верстка, адаптация под телефоны и помощь с запуском.</p>
+        </section>
+
+        <section class="card">
+            <h2>Как мы работаем</h2>
+            <ul class="process-list">
+                <li>Обсуждаем задачи и собираем всю информацию.</li>
+                <li>Я создаю дизайн и верстаю сайт.</li>
+                <li>Показываю результат, вносим правки.</li>
+                <li>Запускаем сайт в интернет!</li>
+            </ul>
+        </section>
+
+        <a href="https://t.me/Podneb3s_fog" class="btn">Написать в Telegram</a>
+    </main>
 
     <footer>
-        <p>© 2026 Разработано «Вайб-студией»</p>
+        <p>© 2026. Разработано «Вайб-студией». Быстро и с душой.</p>
     </footer>
 
 </body>
